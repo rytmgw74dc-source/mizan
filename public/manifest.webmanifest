@@ -1,0 +1,20 @@
+{
+  "name": "ميزان — Mizan",
+  "short_name": "Mizan",
+  "description": "Offline-first personal productivity, prayer-anchored daily planner, smart study tracker, habit companion, and Gemini AI assistant.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
